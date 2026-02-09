@@ -22,31 +22,31 @@ func SeedData(db *gorm.DB) error {
 			Name:     "Coca Cola",
 			Price:    20.00,
 			Stock:    10,
-			ImageURL: "https://example.com/coca-cola.jpg",
+			ImageURL: "",
 		},
 		{
 			Name:     "Pepsi",
 			Price:    20.00,
 			Stock:    8,
-			ImageURL: "https://example.com/pepsi.jpg",
+			ImageURL: "",
 		},
 		{
 			Name:     "Sprite",
 			Price:    20.00,
 			Stock:    5,
-			ImageURL: "https://example.com/sprite.jpg",
+			ImageURL: "",
 		},
 		{
 			Name:     "Lays Chips",
 			Price:    25.00,
 			Stock:    15,
-			ImageURL: "https://example.com/lays.jpg",
+			ImageURL: "",
 		},
 		{
 			Name:     "Bottled Water",
 			Price:    15.00,
 			Stock:    20,
-			ImageURL: "https://example.com/water.jpg",
+			ImageURL: "",
 		},
 	}
 

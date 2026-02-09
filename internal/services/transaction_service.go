@@ -194,8 +194,8 @@ func (s *transactionService) Purchase(req PurchaseRequest) (*PurchaseResponse, e
 	}
 
 	for denom, quantity := range req.MoneyInserted {
-		for i, stock := range moneyStocks {
-			if stock.Denomination == denom {
+		for i := range moneyStocks {
+			if moneyStocks[i].Denomination == denom {
 				moneyStocks[i].Quantity += quantity
 				break
 			}
@@ -203,8 +203,8 @@ func (s *transactionService) Purchase(req PurchaseRequest) (*PurchaseResponse, e
 	}
 
 	for denom, quantity := range changeResult.Breakdown {
-		for i, stock := range moneyStocks {
-			if stock.Denomination == denom {
+		for i := range moneyStocks {
+			if moneyStocks[i].Denomination == denom {
 				moneyStocks[i].Quantity -= quantity
 				break
 			}
